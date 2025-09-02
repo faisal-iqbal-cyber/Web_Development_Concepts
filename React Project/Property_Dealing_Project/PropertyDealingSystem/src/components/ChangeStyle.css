@@ -1,0 +1,71 @@
+
+  .update{
+    min-height: 100vh;
+        width: 100%;
+        background-image:  url('./LOG.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin: 0;
+        padding: 0;
+}
+  
+  h2 {
+    margin-left: 50px;
+    margin-bottom: 25px;
+    margin-top: 20px;
+    color: white;
+  }
+  
+  #div2 {
+    margin-left: 450px;
+    margin-top: 90px;
+    background-color: black;
+    border: 1px solid white;
+    opacity: 0.75;
+    border-radius: 10px;
+    padding-left: 30px;
+    width: 300px;
+    height: 400px;
+  }
+  
+  label {
+    font-size: 18px;
+    color: white;
+  }
+  
+  input {
+    padding: 6px;
+    width: 260px;
+    margin-top: 8px;
+    background-color: white;
+  }
+  
+  input[type="submit"] {
+    border: 2px solid black;
+    border-radius: 7px;
+    color: white;
+    background-color: #2196F3;
+    padding: 7px;
+    width: 108px;
+    margin-left: 82px;
+    margin-top: 22px;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  .password-wrapper {
+    position: relative;
+    width: 280px;
+  }
+  
+  .password-wrapper input {
+    width: calc(92%);
+  }
+  
+  .password-wrapper i {
+    position: absolute;
+    right: 16px;
+    top: 60%;
+    transform: translateY(-50%);
+    cursor: pointer;
+  }

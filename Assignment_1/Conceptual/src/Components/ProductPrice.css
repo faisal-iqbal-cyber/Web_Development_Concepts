@@ -1,0 +1,22 @@
+.product{
+    background-color: rgb(242, 243, 244);
+    border-radius: 5px;
+    height : 60px;
+    width : 88%;
+    margin-left: 27px;
+    margin-bottom: -10px;
+}
+.heading1{
+    font-size: 24px;
+    font-weight: bold;
+    padding-top: 10px;
+    margin-bottom : -50px;
+    margin-left: -100px;
+
+}
+.para1{
+    font-weight: bold;
+    margin-bottom : -500px;
+    font-size: 20px;
+    margin-left: 80px;
+}

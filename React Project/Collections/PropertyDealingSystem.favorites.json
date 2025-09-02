@@ -1,0 +1,84 @@
+[{
+  "_id": {
+    "$oid": "68906ba6120612ff3e5875f2"
+  },
+  "userId": {
+    "$oid": "68905322913c6ecfc464cf47"
+  },
+  "propertyId": {
+    "$oid": "689053dc913c6ecfc464cf4c"
+  },
+  "status": "For Sale",
+  "unitArea": "10 Marla",
+  "propertyType": "Residential",
+  "location": "Sindh, Sahiwal, Gujranwala",
+  "price": "3500000",
+  "image": "https://media.istockphoto.com/id/2175972607/photo/modern-luxury-home-with-geometric-driveway-and-sunset-sky.jpg?s=612x612&w=0&k=20&c=0pvJ_frDStQGywjOptq9XmyEQgVIxfH3Yg7MbYIfIjI=",
+  "createdAt": {
+    "$date": "2025-08-04T08:13:26.431Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68906def5bfa23ae505d7e34"
+  },
+  "userId": {
+    "$oid": "68905322913c6ecfc464cf47"
+  },
+  "propertyId": {
+    "$oid": "6890348dca89ad24c9a47348"
+  },
+  "status": "For Sale",
+  "unitArea": "10 Marla",
+  "propertyType": "Residential",
+  "location": "Sindh, Okara, Gujranwala",
+  "price": "2300852",
+  "image": "https://imagecdn.99acres.com//microsite/wp-content/blogs.dir/6161/files/2024/08/architectural-styles_modern-minimalism-pic-1_pinterest_Youtube.jpg",
+  "createdAt": {
+    "$date": "2025-08-04T08:23:11.671Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68906df35bfa23ae505d7e38"
+  },
+  "userId": {
+    "$oid": "68905322913c6ecfc464cf47"
+  },
+  "propertyId": {
+    "$oid": "68905765913c6ecfc464cf68"
+  },
+  "status": "For Sale",
+  "unitArea": "10 Marla",
+  "propertyType": "Residential",
+  "location": "KPK, Lahore, Gujranwala",
+  "price": "5646800",
+  "image": "https://23226235.fs1.hubspotusercontent-na1.net/hub/23226235/hubfs/exterior-home-design/exterior-home-design-get-photorealistic.png?width=2688&height=1510&name=exterior-home-design-get-photorealistic.png",
+  "createdAt": {
+    "$date": "2025-08-04T08:23:15.997Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68906df65bfa23ae505d7e3b"
+  },
+  "userId": {
+    "$oid": "68905322913c6ecfc464cf47"
+  },
+  "propertyId": {
+    "$oid": "689059da913c6ecfc464cf76"
+  },
+  "status": "For Sale",
+  "unitArea": "10 Marla",
+  "propertyType": "Residential",
+  "location": "KPK, Lahore, Gujranwala",
+  "price": "7564423",
+  "image": "https://cdn.brookfieldresidential.net/-/media/brp/global/modules/news-and-blog/corporate/exterior-paint-modern-home/exterior-of-mosaic-6-in-mosaic-portfolio-at-brighton-crossing-in-brighton-co.jpg?rev=f0e0fb6cb15d43d7beaaccc5e004575e",
+  "createdAt": {
+    "$date": "2025-08-04T08:23:18.490Z"
+  },
+  "__v": 0
+}]

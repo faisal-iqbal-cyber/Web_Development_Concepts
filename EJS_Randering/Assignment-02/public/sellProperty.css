@@ -1,0 +1,104 @@
+.title {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(4, 60, 64);
+}
+
+.body {
+    background-color: rgb(212, 235, 236);
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    border: 2px solid rgb(52, 134, 140);
+    border-radius: 20px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px;
+    width: 100%;
+}
+
+.section-heading {
+    width: 100%;
+    font-size: 20px;
+    color: rgb(4, 60, 64);
+    margin-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.label {
+    width: 45%;
+    font-size: 16px;
+    margin-bottom: 10px;
+    text-align: right;
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+
+.input, .select {
+    width: 50%;
+    margin-bottom: 10px;
+    height: 28px;
+    box-sizing: border-box;
+    padding: 4px;
+    font-size: 16px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 50%;
+    margin-bottom: 10px;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 16px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    transform: scale(1.1);
+    accent-color: rgb(49, 93, 97);
+}
+
+
+.submit {
+    display: block;
+    margin: 30px auto 15px auto;
+    height: 45px;
+    width: 150px;
+    font-size: 18px;
+    border-radius: 20px;
+    color: rgb(209, 251, 255);
+    background-color: rgb(49, 93, 97);
+    border: none;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background-color: rgb(36, 71, 74);
+}

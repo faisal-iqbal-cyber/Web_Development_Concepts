@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Update Property</title>
+  <link rel="stylesheet" href="/UpdateStyle.css">
+</head>
+<body>
+  <div class="update-container">
+    <h2>Update Property Details</h2>
+    <form action="/update" method="POST" class="update-form">
+      <label for="registrationID">Registration ID (to update):</label><br>
+      <input type="text" id="registrationID" name="registrationID" required><br><br>
+
+      <label for="name">New Name:</label><br>
+      <input type="text" id="name" name="name"><br><br>
+
+      <label for="city">New City:</label><br>
+      <input type="text" id="city" name="city"><br><br>
+
+      <label for="minPrice">New Min Price:</label><br>
+      <input type="number" id="minPrice" name="minPrice"><br><br>
+
+      <label for="maxPrice">New Max Price:</label><br>
+      <input type="number" id="maxPrice" name="maxPrice"><br><br>
+
+      <button type="submit">Update Property</button>
+    </form>
+  </div>
+</body>
+</html>

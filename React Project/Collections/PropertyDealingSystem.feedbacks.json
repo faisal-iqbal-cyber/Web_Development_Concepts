@@ -1,0 +1,65 @@
+[{
+  "_id": {
+    "$oid": "68903627ca89ad24c9a4734e"
+  },
+  "userExpRating": 3,
+  "paymentRating": 3,
+  "feedback": "This is an excellent website for selling and buying property",
+  "buyer_id": "12345",
+  "createdAt": {
+    "$date": "2025-08-04T04:25:11.541Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68904eea5455fcd399c079cd"
+  },
+  "userExpRating": 4,
+  "paymentRating": 3,
+  "feedback": "Amazing Experience with these people!",
+  "buyer_id": "12345",
+  "createdAt": {
+    "$date": "2025-08-04T06:10:50.728Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6890552e913c6ecfc464cf52"
+  },
+  "userExpRating": 4,
+  "paymentRating": 4,
+  "feedback": "Amazing Website!",
+  "buyer_id": "12345",
+  "createdAt": {
+    "$date": "2025-08-04T06:37:34.992Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68905916913c6ecfc464cf6e"
+  },
+  "userExpRating": 5,
+  "paymentRating": 5,
+  "feedback": "Excellent Platform!",
+  "buyer_id": "12345",
+  "createdAt": {
+    "$date": "2025-08-04T06:54:14.752Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68905b46913c6ecfc464cf7c"
+  },
+  "userExpRating": 4,
+  "paymentRating": 4,
+  "feedback": "Excellent Experience with these people!",
+  "buyer_id": "12345",
+  "createdAt": {
+    "$date": "2025-08-04T07:03:34.645Z"
+  },
+  "__v": 0
+}]

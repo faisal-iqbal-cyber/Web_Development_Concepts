@@ -1,0 +1,120 @@
+.login-container {
+    width: 400px;
+    margin: 80px auto;
+    
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #2e2e15;
+    margin-bottom: 20px;
+  }
+  
+  label {
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+  }
+  
+  .input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+  }
+  
+  .email-wrapper input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .password-wrapper input {
+    width: 100%;
+    padding: 10px 35px 10px 10px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  /* Icon on left for email */
+  .icon-left {
+    position: absolute;
+    left: 10px;
+    color: #555338;
+    font-size: 16px;
+  }
+  
+  /* Icon on right for password */
+  .icon-right {
+    position: absolute;
+    right: 10px;
+    color: #555338;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 10;
+  }
+  
+  input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #263954;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+    margin-left: -5px;
+  }
+  
+  input[type="submit"]:hover {
+    background-color: #4460a8;
+  }
+  
+  .error {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  
+  .form-links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+  }
+  
+  .form-links a {
+    color: #6b6253;
+    text-decoration: none;
+  }
+  
+  .form-links a:hover {
+    text-decoration: underline;
+  }
+  
+  /* ✅ Hide browser's native eye & autofill icons */
+  input::-ms-reveal,
+  input::-ms-clear {
+    display: none;
+  }
+  
+  input[type="password"]::-webkit-credentials-auto-fill-button {
+    visibility: hidden;
+    display: none !important;
+    pointer-events: none;
+    position: absolute;
+    right: 0;
+  }
+  

@@ -1,0 +1,1960 @@
+[
+  {
+    "id": 1,
+    "first_name": "Michael",
+    "last_name": "Thompson",
+    "email": "millerhaley@wilkins.com",
+    "gender": "Male",
+    "age": 47,
+    "salary": 71992.28,
+    "department": "Marketing",
+    "role": "Director",
+    "is_active": true,
+    "join_date": "2017-10-21",
+    "country": "India",
+    "performance_score": 8,
+    "languages": [
+      "Urdu",
+      "English",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 2,
+    "first_name": "Dorothy",
+    "last_name": "Williams",
+    "email": "zwilson@schneider.com",
+    "gender": "Genderqueer",
+    "age": 70,
+    "salary": 36902.03,
+    "department": "Finance",
+    "role": "Specialist",
+    "is_active": false,
+    "join_date": "2019-01-03",
+    "country": "Canada",
+    "performance_score": 3,
+    "languages": [
+      "Urdu",
+      "German"
+    ]
+  },
+  {
+    "id": 3,
+    "first_name": "Sara",
+    "last_name": "Rowe",
+    "email": "melissa83@hotmail.com",
+    "gender": "Genderqueer",
+    "age": 65,
+    "salary": 102841.34,
+    "department": "Finance",
+    "role": "Specialist",
+    "is_active": true,
+    "join_date": "2022-08-07",
+    "country": "India",
+    "performance_score": 10,
+    "languages": [
+      "English",
+      "Spanish",
+      "Arabic",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 4,
+    "first_name": "Melissa",
+    "last_name": "Marsh",
+    "email": "brightchad@yahoo.com",
+    "gender": "Genderqueer",
+    "age": 27,
+    "salary": 114951.01,
+    "department": "Support",
+    "role": "Engineer",
+    "is_active": false,
+    "join_date": "2024-04-09",
+    "country": "India",
+    "performance_score": 7,
+    "languages": [
+      "Chinese",
+      "Arabic",
+      "Urdu"
+    ]
+  },
+  {
+    "id": 5,
+    "first_name": "Samuel",
+    "last_name": "Green",
+    "email": "ywolfe@hotmail.com",
+    "gender": "Genderqueer",
+    "age": 34,
+    "salary": 143586.71,
+    "department": "Engineering",
+    "role": "Intern",
+    "is_active": false,
+    "join_date": "2021-12-14",
+    "country": "Australia",
+    "performance_score": 9,
+    "languages": [
+      "English",
+      "French"
+    ]
+  },
+  {
+    "id": 6,
+    "first_name": "David",
+    "last_name": "Henderson",
+    "email": "jamesdouglas@singh.com",
+    "gender": "Agender",
+    "age": 65,
+    "salary": 39136.27,
+    "department": "Engineering",
+    "role": "Analyst",
+    "is_active": true,
+    "join_date": "2025-01-23",
+    "country": "India",
+    "performance_score": 2,
+    "languages": [
+      "French",
+      "German"
+    ]
+  },
+  {
+    "id": 7,
+    "first_name": "Nicholas",
+    "last_name": "Perez",
+    "email": "brett85@yahoo.com",
+    "gender": "Non-binary",
+    "age": 66,
+    "salary": 105902.94,
+    "department": "IT",
+    "role": "Engineer",
+    "is_active": false,
+    "join_date": "2016-11-22",
+    "country": "Canada",
+    "performance_score": 2,
+    "languages": [
+      "French",
+      "Arabic",
+      "English",
+      "Urdu"
+    ]
+  },
+  {
+    "id": 8,
+    "first_name": "Jeffrey",
+    "last_name": "Garcia",
+    "email": "annemiller@hotmail.com",
+    "gender": "Bigender",
+    "age": 66,
+    "salary": 34080.23,
+    "department": "Finance",
+    "role": "Specialist",
+    "is_active": true,
+    "join_date": "2023-02-01",
+    "country": "Germany",
+    "performance_score": 9,
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "id": 9,
+    "first_name": "Michele",
+    "last_name": "Williams",
+    "email": "pashley@grant.com",
+    "gender": "Non-binary",
+    "age": 52,
+    "salary": 33411.42,
+    "department": "Sales",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2021-08-16",
+    "country": "Pakistan",
+    "performance_score": 4,
+    "languages": [
+      "Urdu",
+      "Chinese",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 10,
+    "first_name": "Christopher",
+    "last_name": "Hamilton",
+    "email": "petersmichelle@adams-washington.com",
+    "gender": "Female",
+    "age": 27,
+    "salary": 118547.67,
+    "department": "Marketing",
+    "role": "Director",
+    "is_active": false,
+    "join_date": "2017-10-28",
+    "country": "Pakistan",
+    "performance_score": 9,
+    "languages": [
+      "French",
+      "German",
+      "Urdu"
+    ]
+  },
+  {
+    "id": 11,
+    "first_name": "Rhonda",
+    "last_name": "Keith",
+    "email": "scottjacobs@yahoo.com",
+    "gender": "Non-binary",
+    "age": 25,
+    "salary": 128001.22,
+    "department": "Support",
+    "role": "Engineer",
+    "is_active": true,
+    "join_date": "2019-11-11",
+    "country": "Pakistan",
+    "performance_score": 9,
+    "languages": [
+      "French",
+      "Urdu",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 12,
+    "first_name": "Amy",
+    "last_name": "Murray",
+    "email": "bkelley@roach.com",
+    "gender": "Bigender",
+    "age": 28,
+    "salary": 80902.33,
+    "department": "HR",
+    "role": "Specialist",
+    "is_active": true,
+    "join_date": "2025-02-16",
+    "country": "USA",
+    "performance_score": 9,
+    "languages": [
+      "Urdu",
+      "Arabic",
+      "German"
+    ]
+  },
+  {
+    "id": 13,
+    "first_name": "Vanessa",
+    "last_name": "Stevenson",
+    "email": "alexlee@gmail.com",
+    "gender": "Non-binary",
+    "age": 61,
+    "salary": 76357.61,
+    "department": "Marketing",
+    "role": "Manager",
+    "is_active": true,
+    "join_date": "2020-09-07",
+    "country": "UK",
+    "performance_score": 6,
+    "languages": [
+      "Spanish",
+      "Chinese",
+      "English"
+    ]
+  },
+  {
+    "id": 14,
+    "first_name": "Amanda",
+    "last_name": "Russell",
+    "email": "jerry79@hotmail.com",
+    "gender": "Non-binary",
+    "age": 45,
+    "salary": 31969.26,
+    "department": "Sales",
+    "role": "Executive",
+    "is_active": true,
+    "join_date": "2017-08-06",
+    "country": "Pakistan",
+    "performance_score": 1,
+    "languages": [
+      "German",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 15,
+    "first_name": "Nathaniel",
+    "last_name": "Young",
+    "email": "cjohnson@gray.com",
+    "gender": "Male",
+    "age": 50,
+    "salary": 45328.37,
+    "department": "Finance",
+    "role": "Engineer",
+    "is_active": true,
+    "join_date": "2021-10-31",
+    "country": "Australia",
+    "performance_score": 6,
+    "languages": [
+      "Urdu",
+      "English",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 16,
+    "first_name": "Christina",
+    "last_name": "Stewart",
+    "email": "danielroberts@allen-barrera.info",
+    "gender": "Genderqueer",
+    "age": 19,
+    "salary": 116120.14,
+    "department": "Support",
+    "role": "Executive",
+    "is_active": true,
+    "join_date": "2024-09-09",
+    "country": "Canada",
+    "performance_score": 2,
+    "languages": [
+      "German",
+      "Urdu"
+    ]
+  },
+  {
+    "id": 17,
+    "first_name": "Patrick",
+    "last_name": "Coleman",
+    "email": "amberlogan@hotmail.com",
+    "gender": "Female",
+    "age": 70,
+    "salary": 31082.75,
+    "department": "Sales",
+    "role": "Analyst",
+    "is_active": false,
+    "join_date": "2024-02-05",
+    "country": "Canada",
+    "performance_score": 5,
+    "languages": [
+      "Spanish",
+      "Arabic",
+      "German",
+      "Urdu"
+    ]
+  },
+  {
+    "id": 18,
+    "first_name": "Dylan",
+    "last_name": "Davis",
+    "email": "fordmark@may-williams.net",
+    "gender": "Male",
+    "age": 31,
+    "salary": 81961.53,
+    "department": "Marketing",
+    "role": "Manager",
+    "is_active": false,
+    "join_date": "2020-10-28",
+    "country": "Canada",
+    "performance_score": 8,
+    "languages": [
+      "Spanish",
+      "Urdu",
+      "French",
+      "English"
+    ]
+  },
+  {
+    "id": 19,
+    "first_name": "Chad",
+    "last_name": "Aguilar",
+    "email": "mckeeamy@francis.com",
+    "gender": "Agender",
+    "age": 19,
+    "salary": 110743.23,
+    "department": "Engineering",
+    "role": "Analyst",
+    "is_active": false,
+    "join_date": "2018-03-25",
+    "country": "Germany",
+    "performance_score": 5,
+    "languages": [
+      "French",
+      "Urdu"
+    ]
+  },
+  {
+    "id": 20,
+    "first_name": "Michael",
+    "last_name": "Wright",
+    "email": "tyrone17@long.biz",
+    "gender": "Genderfluid",
+    "age": 63,
+    "salary": 112236.09,
+    "department": "HR",
+    "role": "Manager",
+    "is_active": true,
+    "join_date": "2023-07-12",
+    "country": "UK",
+    "performance_score": 2,
+    "languages": [
+      "Arabic",
+      "German",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 21,
+    "first_name": "Heather",
+    "last_name": "Williams",
+    "email": "oburch@hotmail.com",
+    "gender": "Genderfluid",
+    "age": 53,
+    "salary": 62929.58,
+    "department": "HR",
+    "role": "Specialist",
+    "is_active": true,
+    "join_date": "2017-09-13",
+    "country": "India",
+    "performance_score": 1,
+    "languages": [
+      "English",
+      "French",
+      "German",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 22,
+    "first_name": "Kimberly",
+    "last_name": "Moreno",
+    "email": "nwood@gmail.com",
+    "gender": "Female",
+    "age": 32,
+    "salary": 72413.67,
+    "department": "Finance",
+    "role": "Analyst",
+    "is_active": true,
+    "join_date": "2020-03-03",
+    "country": "USA",
+    "performance_score": 7,
+    "languages": [
+      "Spanish",
+      "French",
+      "Urdu"
+    ]
+  },
+  {
+    "id": 23,
+    "first_name": "Stephanie",
+    "last_name": "Smith",
+    "email": "joneslaura@strong.biz",
+    "gender": "Non-binary",
+    "age": 66,
+    "salary": 137001.93,
+    "department": "Support",
+    "role": "Engineer",
+    "is_active": true,
+    "join_date": "2022-11-18",
+    "country": "Australia",
+    "performance_score": 3,
+    "languages": [
+      "French",
+      "Chinese",
+      "German"
+    ]
+  },
+  {
+    "id": 24,
+    "first_name": "Mark",
+    "last_name": "Smith",
+    "email": "matthewbryant@white-carter.com",
+    "gender": "Female",
+    "age": 41,
+    "salary": 40473.47,
+    "department": "Sales",
+    "role": "Director",
+    "is_active": false,
+    "join_date": "2016-12-04",
+    "country": "Canada",
+    "performance_score": 9,
+    "languages": [
+      "Arabic",
+      "Spanish",
+      "French"
+    ]
+  },
+  {
+    "id": 25,
+    "first_name": "Cheyenne",
+    "last_name": "Morse",
+    "email": "jenniferwoodward@preston.info",
+    "gender": "Genderfluid",
+    "age": 58,
+    "salary": 148339.09,
+    "department": "Finance",
+    "role": "Specialist",
+    "is_active": false,
+    "join_date": "2022-12-13",
+    "country": "Australia",
+    "performance_score": 9,
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "id": 26,
+    "first_name": "Melissa",
+    "last_name": "Kelly",
+    "email": "lauren84@patel.com",
+    "gender": "Genderqueer",
+    "age": 64,
+    "salary": 133410.71,
+    "department": "HR",
+    "role": "Executive",
+    "is_active": true,
+    "join_date": "2024-06-22",
+    "country": "India",
+    "performance_score": 3,
+    "languages": [
+      "Spanish",
+      "Urdu",
+      "English"
+    ]
+  },
+  {
+    "id": 27,
+    "first_name": "Michael",
+    "last_name": "Bryant",
+    "email": "carol53@maxwell-douglas.com",
+    "gender": "Genderfluid",
+    "age": 22,
+    "salary": 90887.04,
+    "department": "Engineering",
+    "role": "Analyst",
+    "is_active": false,
+    "join_date": "2019-04-27",
+    "country": "USA",
+    "performance_score": 3,
+    "languages": [
+      "Arabic",
+      "German"
+    ]
+  },
+  {
+    "id": 28,
+    "first_name": "Kimberly",
+    "last_name": "Mccormick",
+    "email": "fsummers@hotmail.com",
+    "gender": "Male",
+    "age": 65,
+    "salary": 45445.32,
+    "department": "Engineering",
+    "role": "Engineer",
+    "is_active": false,
+    "join_date": "2021-11-09",
+    "country": "Pakistan",
+    "performance_score": 8,
+    "languages": [
+      "Urdu",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 29,
+    "first_name": "Eric",
+    "last_name": "Bell",
+    "email": "alberttrevino@gmail.com",
+    "gender": "Male",
+    "age": 35,
+    "salary": 46580.33,
+    "department": "IT",
+    "role": "Specialist",
+    "is_active": false,
+    "join_date": "2022-10-12",
+    "country": "UK",
+    "performance_score": 2,
+    "languages": [
+      "Arabic",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 30,
+    "first_name": "Vickie",
+    "last_name": "Washington",
+    "email": "lindseycurtis@krueger.biz",
+    "gender": "Female",
+    "age": 50,
+    "salary": 84614.01,
+    "department": "Marketing",
+    "role": "Executive",
+    "is_active": true,
+    "join_date": "2021-02-22",
+    "country": "Canada",
+    "performance_score": 7,
+    "languages": [
+      "German",
+      "Chinese",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 31,
+    "first_name": "John",
+    "last_name": "Aguirre",
+    "email": "griffindonna@hotmail.com",
+    "gender": "Genderfluid",
+    "age": 27,
+    "salary": 140265.03,
+    "department": "IT",
+    "role": "Engineer",
+    "is_active": false,
+    "join_date": "2019-05-18",
+    "country": "Canada",
+    "performance_score": 5,
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "id": 32,
+    "first_name": "Nathan",
+    "last_name": "Johnson",
+    "email": "wendyjohnson@solis-young.info",
+    "gender": "Genderqueer",
+    "age": 70,
+    "salary": 39337.33,
+    "department": "Support",
+    "role": "Director",
+    "is_active": true,
+    "join_date": "2016-01-06",
+    "country": "UK",
+    "performance_score": 9,
+    "languages": [
+      "Chinese",
+      "German"
+    ]
+  },
+  {
+    "id": 33,
+    "first_name": "Jasmin",
+    "last_name": "Martin",
+    "email": "mcdanielcathy@martinez.org",
+    "gender": "Non-binary",
+    "age": 32,
+    "salary": 111221.81,
+    "department": "Support",
+    "role": "Manager",
+    "is_active": false,
+    "join_date": "2018-03-05",
+    "country": "Australia",
+    "performance_score": 3,
+    "languages": [
+      "English",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 34,
+    "first_name": "Susan",
+    "last_name": "Duran",
+    "email": "paul68@gmail.com",
+    "gender": "Genderfluid",
+    "age": 63,
+    "salary": 66365.37,
+    "department": "IT",
+    "role": "Manager",
+    "is_active": false,
+    "join_date": "2021-08-11",
+    "country": "USA",
+    "performance_score": 10,
+    "languages": [
+      "Chinese"
+    ]
+  },
+  {
+    "id": 35,
+    "first_name": "Anthony",
+    "last_name": "Coleman",
+    "email": "mbishop@saunders-cook.info",
+    "gender": "Male",
+    "age": 29,
+    "salary": 61105.5,
+    "department": "Sales",
+    "role": "Intern",
+    "is_active": false,
+    "join_date": "2017-04-24",
+    "country": "Australia",
+    "performance_score": 9,
+    "languages": [
+      "German",
+      "English",
+      "Chinese",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 36,
+    "first_name": "Ryan",
+    "last_name": "Cain",
+    "email": "jill43@mccoy-murphy.net",
+    "gender": "Female",
+    "age": 33,
+    "salary": 86190.85,
+    "department": "IT",
+    "role": "Manager",
+    "is_active": true,
+    "join_date": "2024-11-16",
+    "country": "USA",
+    "performance_score": 7,
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "id": 37,
+    "first_name": "Nicholas",
+    "last_name": "Richards",
+    "email": "hspence@moody.com",
+    "gender": "Male",
+    "age": 46,
+    "salary": 85339.43,
+    "department": "Marketing",
+    "role": "Executive",
+    "is_active": true,
+    "join_date": "2018-06-18",
+    "country": "India",
+    "performance_score": 6,
+    "languages": [
+      "Chinese",
+      "German",
+      "Urdu",
+      "French"
+    ]
+  },
+  {
+    "id": 38,
+    "first_name": "Renee",
+    "last_name": "Stokes",
+    "email": "xphillips@white.info",
+    "gender": "Agender",
+    "age": 39,
+    "salary": 44641.27,
+    "department": "Marketing",
+    "role": "Manager",
+    "is_active": false,
+    "join_date": "2015-08-11",
+    "country": "Canada",
+    "performance_score": 10,
+    "languages": [
+      "German"
+    ]
+  },
+  {
+    "id": 39,
+    "first_name": "Hunter",
+    "last_name": "Villegas",
+    "email": "austinpittman@lynch.com",
+    "gender": "Bigender",
+    "age": 62,
+    "salary": 96293.17,
+    "department": "Support",
+    "role": "Director",
+    "is_active": true,
+    "join_date": "2019-02-23",
+    "country": "USA",
+    "performance_score": 1,
+    "languages": [
+      "Chinese",
+      "German",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 40,
+    "first_name": "Terri",
+    "last_name": "Nicholson",
+    "email": "othompson@yahoo.com",
+    "gender": "Bigender",
+    "age": 45,
+    "salary": 55341.91,
+    "department": "Marketing",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2023-11-01",
+    "country": "Australia",
+    "performance_score": 10,
+    "languages": [
+      "German"
+    ]
+  },
+  {
+    "id": 41,
+    "first_name": "Teresa",
+    "last_name": "Stewart",
+    "email": "sherribush@yahoo.com",
+    "gender": "Male",
+    "age": 53,
+    "salary": 119824.1,
+    "department": "HR",
+    "role": "Executive",
+    "is_active": false,
+    "join_date": "2017-01-21",
+    "country": "India",
+    "performance_score": 6,
+    "languages": [
+      "German"
+    ]
+  },
+  {
+    "id": 42,
+    "first_name": "Katie",
+    "last_name": "Barber",
+    "email": "gonzalezlauren@hardin.net",
+    "gender": "Non-binary",
+    "age": 70,
+    "salary": 100373.62,
+    "department": "Engineering",
+    "role": "Director",
+    "is_active": false,
+    "join_date": "2019-09-25",
+    "country": "India",
+    "performance_score": 3,
+    "languages": [
+      "Chinese",
+      "Urdu"
+    ]
+  },
+  {
+    "id": 43,
+    "first_name": "Janice",
+    "last_name": "Walker",
+    "email": "jerome17@bryant.com",
+    "gender": "Male",
+    "age": 52,
+    "salary": 148089.32,
+    "department": "Finance",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2022-10-03",
+    "country": "India",
+    "performance_score": 6,
+    "languages": [
+      "Chinese",
+      "Spanish",
+      "French"
+    ]
+  },
+  {
+    "id": 44,
+    "first_name": "Katherine",
+    "last_name": "Brown",
+    "email": "xanderson@hotmail.com",
+    "gender": "Bigender",
+    "age": 36,
+    "salary": 90666.35,
+    "department": "Support",
+    "role": "Manager",
+    "is_active": true,
+    "join_date": "2022-06-26",
+    "country": "Australia",
+    "performance_score": 4,
+    "languages": [
+      "Arabic",
+      "French",
+      "English"
+    ]
+  },
+  {
+    "id": 45,
+    "first_name": "Justin",
+    "last_name": "Lee",
+    "email": "dianaserrano@brennan.net",
+    "gender": "Female",
+    "age": 58,
+    "salary": 120461.24,
+    "department": "IT",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2023-12-22",
+    "country": "India",
+    "performance_score": 3,
+    "languages": [
+      "Chinese",
+      "English",
+      "Urdu"
+    ]
+  },
+  {
+    "id": 46,
+    "first_name": "Sean",
+    "last_name": "Fowler",
+    "email": "marissa28@compton-roach.com",
+    "gender": "Genderqueer",
+    "age": 61,
+    "salary": 124981.58,
+    "department": "Support",
+    "role": "Executive",
+    "is_active": true,
+    "join_date": "2025-06-12",
+    "country": "India",
+    "performance_score": 7,
+    "languages": [
+      "English",
+      "Urdu",
+      "French"
+    ]
+  },
+  {
+    "id": 47,
+    "first_name": "Joseph",
+    "last_name": "Coleman",
+    "email": "carpentergary@leonard-green.biz",
+    "gender": "Bigender",
+    "age": 62,
+    "salary": 68338.53,
+    "department": "HR",
+    "role": "Specialist",
+    "is_active": false,
+    "join_date": "2019-03-21",
+    "country": "Canada",
+    "performance_score": 4,
+    "languages": [
+      "German",
+      "Chinese",
+      "Urdu",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 48,
+    "first_name": "Cristina",
+    "last_name": "Solis",
+    "email": "dale77@gmail.com",
+    "gender": "Non-binary",
+    "age": 44,
+    "salary": 66876.02,
+    "department": "IT",
+    "role": "Manager",
+    "is_active": false,
+    "join_date": "2021-07-28",
+    "country": "Canada",
+    "performance_score": 5,
+    "languages": [
+      "Arabic",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 49,
+    "first_name": "Carol",
+    "last_name": "Harrell",
+    "email": "ntaylor@yahoo.com",
+    "gender": "Genderfluid",
+    "age": 56,
+    "salary": 117230.33,
+    "department": "IT",
+    "role": "Analyst",
+    "is_active": false,
+    "join_date": "2024-01-08",
+    "country": "UK",
+    "performance_score": 3,
+    "languages": [
+      "German",
+      "Urdu",
+      "Spanish",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 50,
+    "first_name": "Mark",
+    "last_name": "Johnson",
+    "email": "bbradley@hotmail.com",
+    "gender": "Genderqueer",
+    "age": 21,
+    "salary": 124471.09,
+    "department": "IT",
+    "role": "Analyst",
+    "is_active": true,
+    "join_date": "2022-04-09",
+    "country": "Canada",
+    "performance_score": 10,
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "id": 51,
+    "first_name": "Christine",
+    "last_name": "Harvey",
+    "email": "erikaking@keller.biz",
+    "gender": "Male",
+    "age": 41,
+    "salary": 138339.06,
+    "department": "Finance",
+    "role": "Director",
+    "is_active": false,
+    "join_date": "2024-02-26",
+    "country": "Pakistan",
+    "performance_score": 7,
+    "languages": [
+      "Chinese",
+      "French"
+    ]
+  },
+  {
+    "id": 52,
+    "first_name": "Gerald",
+    "last_name": "Carpenter",
+    "email": "thompsonholly@gmail.com",
+    "gender": "Bigender",
+    "age": 56,
+    "salary": 69100.18,
+    "department": "Sales",
+    "role": "Specialist",
+    "is_active": false,
+    "join_date": "2018-05-03",
+    "country": "India",
+    "performance_score": 1,
+    "languages": [
+      "German",
+      "English",
+      "French"
+    ]
+  },
+  {
+    "id": 53,
+    "first_name": "Brian",
+    "last_name": "Hall",
+    "email": "stevenwilliams@jimenez.com",
+    "gender": "Non-binary",
+    "age": 42,
+    "salary": 70360.47,
+    "department": "Marketing",
+    "role": "Executive",
+    "is_active": false,
+    "join_date": "2016-06-19",
+    "country": "India",
+    "performance_score": 6,
+    "languages": [
+      "German",
+      "French",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 54,
+    "first_name": "Michael",
+    "last_name": "Rios",
+    "email": "allisonjacqueline@gmail.com",
+    "gender": "Genderqueer",
+    "age": 24,
+    "salary": 134332.31,
+    "department": "Sales",
+    "role": "Engineer",
+    "is_active": true,
+    "join_date": "2019-01-05",
+    "country": "Pakistan",
+    "performance_score": 2,
+    "languages": [
+      "German"
+    ]
+  },
+  {
+    "id": 55,
+    "first_name": "Lori",
+    "last_name": "Poole",
+    "email": "kristijones@carter.com",
+    "gender": "Female",
+    "age": 49,
+    "salary": 51152.45,
+    "department": "Marketing",
+    "role": "Director",
+    "is_active": false,
+    "join_date": "2024-01-21",
+    "country": "Australia",
+    "performance_score": 5,
+    "languages": [
+      "German",
+      "French",
+      "Chinese",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 56,
+    "first_name": "Helen",
+    "last_name": "Hurley",
+    "email": "michelledavis@smith-williams.com",
+    "gender": "Non-binary",
+    "age": 35,
+    "salary": 77456.63,
+    "department": "Marketing",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2021-07-15",
+    "country": "Canada",
+    "performance_score": 8,
+    "languages": [
+      "Chinese",
+      "English",
+      "Urdu",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 57,
+    "first_name": "John",
+    "last_name": "Stokes",
+    "email": "huntjames@gibson.com",
+    "gender": "Genderfluid",
+    "age": 34,
+    "salary": 141162.13,
+    "department": "IT",
+    "role": "Analyst",
+    "is_active": true,
+    "join_date": "2021-02-23",
+    "country": "UK",
+    "performance_score": 1,
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "id": 58,
+    "first_name": "Rebecca",
+    "last_name": "Perez",
+    "email": "ronald18@gmail.com",
+    "gender": "Female",
+    "age": 69,
+    "salary": 74146.2,
+    "department": "Support",
+    "role": "Specialist",
+    "is_active": false,
+    "join_date": "2019-10-28",
+    "country": "Australia",
+    "performance_score": 4,
+    "languages": [
+      "Arabic",
+      "French",
+      "English"
+    ]
+  },
+  {
+    "id": 59,
+    "first_name": "Amanda",
+    "last_name": "Contreras",
+    "email": "nelsoncharles@mccoy-rodriguez.com",
+    "gender": "Genderfluid",
+    "age": 68,
+    "salary": 80681.71,
+    "department": "Engineering",
+    "role": "Specialist",
+    "is_active": true,
+    "join_date": "2023-07-15",
+    "country": "Australia",
+    "performance_score": 4,
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "id": 60,
+    "first_name": "Lawrence",
+    "last_name": "Smith",
+    "email": "carl68@gmail.com",
+    "gender": "Non-binary",
+    "age": 21,
+    "salary": 41015.95,
+    "department": "Finance",
+    "role": "Engineer",
+    "is_active": true,
+    "join_date": "2024-02-06",
+    "country": "Germany",
+    "performance_score": 5,
+    "languages": [
+      "Chinese"
+    ]
+  },
+  {
+    "id": 61,
+    "first_name": "Emma",
+    "last_name": "Cook",
+    "email": "barnesruben@gmail.com",
+    "gender": "Bigender",
+    "age": 54,
+    "salary": 78496.74,
+    "department": "Support",
+    "role": "Specialist",
+    "is_active": true,
+    "join_date": "2015-08-31",
+    "country": "USA",
+    "performance_score": 9,
+    "languages": [
+      "Arabic",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 62,
+    "first_name": "Greg",
+    "last_name": "Woods",
+    "email": "smithdonald@figueroa-webb.com",
+    "gender": "Male",
+    "age": 60,
+    "salary": 136252.64,
+    "department": "IT",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2018-02-24",
+    "country": "Pakistan",
+    "performance_score": 8,
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "id": 63,
+    "first_name": "Shawna",
+    "last_name": "Hicks",
+    "email": "perkinstracy@acosta.com",
+    "gender": "Bigender",
+    "age": 28,
+    "salary": 87950.22,
+    "department": "HR",
+    "role": "Engineer",
+    "is_active": false,
+    "join_date": "2022-03-16",
+    "country": "Australia",
+    "performance_score": 5,
+    "languages": [
+      "Spanish",
+      "Chinese",
+      "German"
+    ]
+  },
+  {
+    "id": 64,
+    "first_name": "Christopher",
+    "last_name": "Camacho",
+    "email": "beverlyacevedo@gmail.com",
+    "gender": "Genderfluid",
+    "age": 48,
+    "salary": 103978.23,
+    "department": "Sales",
+    "role": "Director",
+    "is_active": false,
+    "join_date": "2022-04-01",
+    "country": "UK",
+    "performance_score": 10,
+    "languages": [
+      "English",
+      "Spanish",
+      "Urdu",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 65,
+    "first_name": "Alan",
+    "last_name": "King",
+    "email": "xyang@gmail.com",
+    "gender": "Bigender",
+    "age": 65,
+    "salary": 122069.99,
+    "department": "Sales",
+    "role": "Engineer",
+    "is_active": true,
+    "join_date": "2020-10-25",
+    "country": "Canada",
+    "performance_score": 4,
+    "languages": [
+      "French",
+      "German",
+      "Urdu",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 66,
+    "first_name": "Michael",
+    "last_name": "Jennings",
+    "email": "fisherjeremy@yahoo.com",
+    "gender": "Genderqueer",
+    "age": 27,
+    "salary": 30081.03,
+    "department": "Support",
+    "role": "Intern",
+    "is_active": false,
+    "join_date": "2023-09-15",
+    "country": "Germany",
+    "performance_score": 10,
+    "languages": [
+      "German",
+      "Urdu",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 67,
+    "first_name": "Adam",
+    "last_name": "Reed",
+    "email": "michael01@wilcox-stout.com",
+    "gender": "Male",
+    "age": 27,
+    "salary": 132606.38,
+    "department": "IT",
+    "role": "Intern",
+    "is_active": false,
+    "join_date": "2019-11-15",
+    "country": "UK",
+    "performance_score": 1,
+    "languages": [
+      "German",
+      "English",
+      "Spanish",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 68,
+    "first_name": "Bryce",
+    "last_name": "Cunningham",
+    "email": "ballen@riley-graham.com",
+    "gender": "Female",
+    "age": 30,
+    "salary": 118667.89,
+    "department": "Engineering",
+    "role": "Executive",
+    "is_active": true,
+    "join_date": "2017-10-20",
+    "country": "Australia",
+    "performance_score": 5,
+    "languages": [
+      "English",
+      "Chinese",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 69,
+    "first_name": "Antonio",
+    "last_name": "Thompson",
+    "email": "amandamoran@hotmail.com",
+    "gender": "Female",
+    "age": 53,
+    "salary": 81213.55,
+    "department": "Sales",
+    "role": "Director",
+    "is_active": false,
+    "join_date": "2022-10-19",
+    "country": "Australia",
+    "performance_score": 1,
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "id": 70,
+    "first_name": "Tamara",
+    "last_name": "Greene",
+    "email": "kimberlygiles@martin.com",
+    "gender": "Agender",
+    "age": 45,
+    "salary": 64237.56,
+    "department": "HR",
+    "role": "Manager",
+    "is_active": true,
+    "join_date": "2022-11-20",
+    "country": "Australia",
+    "performance_score": 9,
+    "languages": [
+      "French",
+      "German",
+      "Chinese",
+      "English"
+    ]
+  },
+  {
+    "id": 71,
+    "first_name": "Chad",
+    "last_name": "Bell",
+    "email": "charlesmorgan@yahoo.com",
+    "gender": "Non-binary",
+    "age": 21,
+    "salary": 116699.49,
+    "department": "HR",
+    "role": "Analyst",
+    "is_active": false,
+    "join_date": "2015-11-16",
+    "country": "Germany",
+    "performance_score": 10,
+    "languages": [
+      "Chinese",
+      "English"
+    ]
+  },
+  {
+    "id": 72,
+    "first_name": "Barbara",
+    "last_name": "Gordon",
+    "email": "whoward@hotmail.com",
+    "gender": "Genderqueer",
+    "age": 52,
+    "salary": 30447.4,
+    "department": "Sales",
+    "role": "Executive",
+    "is_active": false,
+    "join_date": "2024-12-15",
+    "country": "Germany",
+    "performance_score": 5,
+    "languages": [
+      "Spanish",
+      "English"
+    ]
+  },
+  {
+    "id": 73,
+    "first_name": "Carrie",
+    "last_name": "Larson",
+    "email": "ksmith@gmail.com",
+    "gender": "Non-binary",
+    "age": 50,
+    "salary": 84149.25,
+    "department": "Engineering",
+    "role": "Analyst",
+    "is_active": true,
+    "join_date": "2018-10-20",
+    "country": "USA",
+    "performance_score": 5,
+    "languages": [
+      "English",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 74,
+    "first_name": "Daniel",
+    "last_name": "Meyers",
+    "email": "tfernandez@hotmail.com",
+    "gender": "Bigender",
+    "age": 44,
+    "salary": 76351.54,
+    "department": "IT",
+    "role": "Director",
+    "is_active": true,
+    "join_date": "2021-10-02",
+    "country": "UK",
+    "performance_score": 9,
+    "languages": [
+      "French",
+      "English",
+      "Arabic",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 75,
+    "first_name": "Walter",
+    "last_name": "Brown",
+    "email": "erinbruce@yahoo.com",
+    "gender": "Male",
+    "age": 68,
+    "salary": 81672.18,
+    "department": "Marketing",
+    "role": "Analyst",
+    "is_active": true,
+    "join_date": "2019-02-14",
+    "country": "Canada",
+    "performance_score": 2,
+    "languages": [
+      "English",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 76,
+    "first_name": "Jessica",
+    "last_name": "Walton",
+    "email": "thomasanna@yahoo.com",
+    "gender": "Non-binary",
+    "age": 58,
+    "salary": 115693.09,
+    "department": "Sales",
+    "role": "Engineer",
+    "is_active": true,
+    "join_date": "2023-03-15",
+    "country": "USA",
+    "performance_score": 8,
+    "languages": [
+      "French",
+      "Spanish",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 77,
+    "first_name": "Christina",
+    "last_name": "Anderson",
+    "email": "littlebrenda@allen.biz",
+    "gender": "Genderfluid",
+    "age": 40,
+    "salary": 130255.47,
+    "department": "IT",
+    "role": "Intern",
+    "is_active": false,
+    "join_date": "2020-08-10",
+    "country": "Canada",
+    "performance_score": 6,
+    "languages": [
+      "Urdu",
+      "English"
+    ]
+  },
+  {
+    "id": 78,
+    "first_name": "Anthony",
+    "last_name": "Holmes",
+    "email": "tfuller@romero.biz",
+    "gender": "Bigender",
+    "age": 31,
+    "salary": 143000.2,
+    "department": "Finance",
+    "role": "Manager",
+    "is_active": false,
+    "join_date": "2015-11-02",
+    "country": "USA",
+    "performance_score": 5,
+    "languages": [
+      "German",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 79,
+    "first_name": "David",
+    "last_name": "Phillips",
+    "email": "marylynn@gmail.com",
+    "gender": "Genderfluid",
+    "age": 36,
+    "salary": 45715.39,
+    "department": "Marketing",
+    "role": "Analyst",
+    "is_active": true,
+    "join_date": "2018-08-02",
+    "country": "Canada",
+    "performance_score": 3,
+    "languages": [
+      "Spanish"
+    ]
+  },
+  {
+    "id": 80,
+    "first_name": "Janice",
+    "last_name": "Church",
+    "email": "kerri28@hotmail.com",
+    "gender": "Non-binary",
+    "age": 47,
+    "salary": 136096.88,
+    "department": "Sales",
+    "role": "Engineer",
+    "is_active": true,
+    "join_date": "2019-10-01",
+    "country": "Australia",
+    "performance_score": 4,
+    "languages": [
+      "French"
+    ]
+  },
+  {
+    "id": 81,
+    "first_name": "Daniel",
+    "last_name": "Brown",
+    "email": "brittanybernard@harris.com",
+    "gender": "Bigender",
+    "age": 22,
+    "salary": 60690.02,
+    "department": "Support",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2022-02-22",
+    "country": "Canada",
+    "performance_score": 5,
+    "languages": [
+      "French",
+      "German",
+      "English"
+    ]
+  },
+  {
+    "id": 82,
+    "first_name": "Angela",
+    "last_name": "Krause",
+    "email": "alyssahooper@benitez-johnson.com",
+    "gender": "Non-binary",
+    "age": 34,
+    "salary": 143490.75,
+    "department": "Sales",
+    "role": "Director",
+    "is_active": true,
+    "join_date": "2021-07-20",
+    "country": "USA",
+    "performance_score": 6,
+    "languages": [
+      "Arabic",
+      "Chinese",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 83,
+    "first_name": "William",
+    "last_name": "Chapman",
+    "email": "renee52@harris-saunders.org",
+    "gender": "Male",
+    "age": 55,
+    "salary": 45451.72,
+    "department": "HR",
+    "role": "Executive",
+    "is_active": true,
+    "join_date": "2024-10-14",
+    "country": "Germany",
+    "performance_score": 5,
+    "languages": [
+      "English",
+      "Arabic",
+      "Chinese",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 84,
+    "first_name": "Stephanie",
+    "last_name": "Smith",
+    "email": "lrogers@smith.net",
+    "gender": "Female",
+    "age": 22,
+    "salary": 87271.5,
+    "department": "Finance",
+    "role": "Executive",
+    "is_active": true,
+    "join_date": "2016-03-04",
+    "country": "USA",
+    "performance_score": 2,
+    "languages": [
+      "French",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 85,
+    "first_name": "Keith",
+    "last_name": "Norris",
+    "email": "lindseypage@yahoo.com",
+    "gender": "Genderqueer",
+    "age": 31,
+    "salary": 116112.64,
+    "department": "Marketing",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2023-05-20",
+    "country": "Canada",
+    "performance_score": 1,
+    "languages": [
+      "Chinese",
+      "English"
+    ]
+  },
+  {
+    "id": 86,
+    "first_name": "Cody",
+    "last_name": "Taylor",
+    "email": "lorrainecalhoun@hotmail.com",
+    "gender": "Genderfluid",
+    "age": 49,
+    "salary": 113983.53,
+    "department": "Support",
+    "role": "Director",
+    "is_active": false,
+    "join_date": "2022-07-24",
+    "country": "USA",
+    "performance_score": 2,
+    "languages": [
+      "Chinese",
+      "English"
+    ]
+  },
+  {
+    "id": 87,
+    "first_name": "Douglas",
+    "last_name": "Moore",
+    "email": "ricardocrawford@hotmail.com",
+    "gender": "Genderfluid",
+    "age": 32,
+    "salary": 141930.39,
+    "department": "Finance",
+    "role": "Manager",
+    "is_active": false,
+    "join_date": "2015-08-03",
+    "country": "UK",
+    "performance_score": 7,
+    "languages": [
+      "Arabic",
+      "English"
+    ]
+  },
+  {
+    "id": 88,
+    "first_name": "Brenda",
+    "last_name": "Mcknight",
+    "email": "kimkathleen@schroeder.com",
+    "gender": "Genderfluid",
+    "age": 56,
+    "salary": 106455.85,
+    "department": "Sales",
+    "role": "Engineer",
+    "is_active": false,
+    "join_date": "2018-10-27",
+    "country": "Canada",
+    "performance_score": 5,
+    "languages": [
+      "Spanish",
+      "Urdu",
+      "Arabic"
+    ]
+  },
+  {
+    "id": 89,
+    "first_name": "Victor",
+    "last_name": "Ford",
+    "email": "zachary97@hotmail.com",
+    "gender": "Agender",
+    "age": 28,
+    "salary": 147776.93,
+    "department": "IT",
+    "role": "Director",
+    "is_active": true,
+    "join_date": "2016-08-31",
+    "country": "Pakistan",
+    "performance_score": 4,
+    "languages": [
+      "English"
+    ]
+  },
+  {
+    "id": 90,
+    "first_name": "Barbara",
+    "last_name": "Watts",
+    "email": "montoyamakayla@yahoo.com",
+    "gender": "Genderfluid",
+    "age": 21,
+    "salary": 105070.16,
+    "department": "Support",
+    "role": "Intern",
+    "is_active": false,
+    "join_date": "2020-08-11",
+    "country": "Germany",
+    "performance_score": 7,
+    "languages": [
+      "Chinese",
+      "Arabic",
+      "German",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 91,
+    "first_name": "James",
+    "last_name": "Wood",
+    "email": "george65@yahoo.com",
+    "gender": "Male",
+    "age": 38,
+    "salary": 66382.4,
+    "department": "Support",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2016-03-29",
+    "country": "UK",
+    "performance_score": 9,
+    "languages": [
+      "Arabic",
+      "Chinese",
+      "Urdu",
+      "German"
+    ]
+  },
+  {
+    "id": 92,
+    "first_name": "Matthew",
+    "last_name": "Owens",
+    "email": "sullivandavid@rojas.com",
+    "gender": "Genderfluid",
+    "age": 67,
+    "salary": 116458.74,
+    "department": "HR",
+    "role": "Executive",
+    "is_active": false,
+    "join_date": "2021-11-01",
+    "country": "Pakistan",
+    "performance_score": 1,
+    "languages": [
+      "Chinese"
+    ]
+  },
+  {
+    "id": 93,
+    "first_name": "Heather",
+    "last_name": "Eaton",
+    "email": "ohays@gmail.com",
+    "gender": "Agender",
+    "age": 62,
+    "salary": 123061.25,
+    "department": "Marketing",
+    "role": "Intern",
+    "is_active": true,
+    "join_date": "2024-01-05",
+    "country": "India",
+    "performance_score": 4,
+    "languages": [
+      "Arabic",
+      "German",
+      "Urdu",
+      "Spanish"
+    ]
+  },
+  {
+    "id": 94,
+    "first_name": "Elizabeth",
+    "last_name": "Wilkins",
+    "email": "johnbailey@caldwell-garza.org",
+    "gender": "Genderqueer",
+    "age": 27,
+    "salary": 127016.21,
+    "department": "Engineering",
+    "role": "Manager",
+    "is_active": true,
+    "join_date": "2021-03-26",
+    "country": "Australia",
+    "performance_score": 2,
+    "languages": [
+      "Chinese",
+      "French",
+      "German",
+      "English"
+    ]
+  },
+  {
+    "id": 95,
+    "first_name": "Daniel",
+    "last_name": "Massey",
+    "email": "angelaproctor@yahoo.com",
+    "gender": "Non-binary",
+    "age": 60,
+    "salary": 116186.44,
+    "department": "IT",
+    "role": "Analyst",
+    "is_active": false,
+    "join_date": "2017-03-13",
+    "country": "Pakistan",
+    "performance_score": 5,
+    "languages": [
+      "Arabic"
+    ]
+  },
+  {
+    "id": 96,
+    "first_name": "Joann",
+    "last_name": "Stark",
+    "email": "jcarey@spencer.org",
+    "gender": "Non-binary",
+    "age": 26,
+    "salary": 45926.33,
+    "department": "Support",
+    "role": "Manager",
+    "is_active": false,
+    "join_date": "2021-06-10",
+    "country": "India",
+    "performance_score": 2,
+    "languages": [
+      "Arabic",
+      "Spanish",
+      "Chinese",
+      "French"
+    ]
+  },
+  {
+    "id": 97,
+    "first_name": "Cynthia",
+    "last_name": "Taylor",
+    "email": "ghamilton@ramirez-hansen.net",
+    "gender": "Bigender",
+    "age": 18,
+    "salary": 83010.01,
+    "department": "Marketing",
+    "role": "Specialist",
+    "is_active": false,
+    "join_date": "2015-09-15",
+    "country": "Australia",
+    "performance_score": 5,
+    "languages": [
+      "Arabic",
+      "Spanish",
+      "French",
+      "English"
+    ]
+  },
+  {
+    "id": 98,
+    "first_name": "Shelley",
+    "last_name": "Young",
+    "email": "mariabrooks@thompson-ford.net",
+    "gender": "Genderqueer",
+    "age": 50,
+    "salary": 132510.26,
+    "department": "Sales",
+    "role": "Manager",
+    "is_active": false,
+    "join_date": "2019-10-01",
+    "country": "UK",
+    "performance_score": 1,
+    "languages": [
+      "English",
+      "Chinese"
+    ]
+  },
+  {
+    "id": 99,
+    "first_name": "Amanda",
+    "last_name": "Lee",
+    "email": "averybrianna@yahoo.com",
+    "gender": "Bigender",
+    "age": 33,
+    "salary": 69169.65,
+    "department": "HR",
+    "role": "Manager",
+    "is_active": true,
+    "join_date": "2021-12-14",
+    "country": "Germany",
+    "performance_score": 3,
+    "languages": [
+      "Spanish",
+      "Arabic",
+      "English",
+      "German"
+    ]
+  },
+  {
+    "id": 100,
+    "first_name": "Kevin",
+    "last_name": "Hernandez",
+    "email": "larry36@gmail.com",
+    "gender": "Agender",
+    "age": 69,
+    "salary": 67772.11,
+    "department": "HR",
+    "role": "Engineer",
+    "is_active": true,
+    "join_date": "2021-11-29",
+    "country": "USA",
+    "performance_score": 3,
+    "languages": [
+      "Chinese",
+      "Arabic",
+      "German"
+    ]
+  }
+]

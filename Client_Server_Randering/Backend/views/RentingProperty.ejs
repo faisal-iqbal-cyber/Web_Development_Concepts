@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Renting Property Form</title>
+  <link rel="stylesheet" href="/RentingStyle.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1 class="heading">Renting Property</h1>
+    <form action="/RentingProperty" method="post">
+      
+      <fieldset class="form-section">
+        <legend class="section-title">Owner Information</legend>
+        
+        <label class="form-label">Name:</label>
+        <input class="form-input" type="text" name="name" placeholder="Enter Your Name" required>
+
+        <label class="form-label">Registration ID:</label>
+        <input class="form-input" type="text" name="id" placeholder="Registration Number" required>
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend class="section-title">Property Location</legend>
+        
+        <label class="form-label">Province:</label>
+        <select class="form-input" name="province" required>
+          <option>Punjab</option>
+          <option>Sindh</option>
+          <option>KPK</option>
+          <option>Balochistan</option>
+        </select>
+
+        <label class="form-label">District:</label>
+        <input class="form-input" type="text" name="district" placeholder="District" required>
+
+        <label class="form-label">City:</label>
+        <select class="form-input" name="city">
+          <option>Lahore</option>
+          <option>Karachi</option>
+          <option>Islamabad</option>
+          <option>Peshawar</option>
+        </select>
+
+        <label class="form-label">Street Number:</label>
+        <input class="form-input" type="text" name="streetNumber" placeholder="Street Number">
+
+        <label class="form-label">House/Plot Number:</label>
+        <input class="form-input" type="text" name="houseNumber" placeholder="House Number">
+
+        <label class="form-label">Postal Code:</label>
+        <input class="form-input" type="text" name="postalCode" placeholder="Postal Code">
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend class="section-title">Property Details</legend>
+
+        <label class="form-label">Property Type:</label>
+        <div class="form-radio-group">
+          <label><input type="radio" name="propertyType" value="Residential"> Residential</label>
+          <label><input type="radio" name="propertyType" value="Commercial"> Commercial</label>
+          <label><input type="radio" name="propertyType" value="Industrial"> Industrial</label>
+        </div>
+
+        <label class="form-label">Unit Area:</label>
+        <select class="form-input" name="unitArea">
+          <option>3 Marla</option>
+          <option>5 Marla</option>
+          <option>10 Marla</option>
+          <option>1 Kanal</option>
+        </select>
+
+        <label class="form-label">Stories:</label>
+        <input class="form-input" type="text" name="stories" placeholder="no. of Stories">
+
+        <label class="form-label">Bedrooms:</label>
+        <input class="form-input" type="text" name="beds" placeholder="no. of Beds">
+
+        <label class="form-label">Washrooms:</label>
+        <input class="form-input" type="text" name="washrooms" placeholder="no. of Washrooms">
+
+        <label class="form-label">Amenities:</label>
+        <div class="form-checkbox-group">
+          <label><input type="checkbox" name="amenities" value="Water"> Water</label>
+          <label><input type="checkbox" name="amenities" value="Gas"> Gas</label>
+          <label><input type="checkbox" name="amenities" value="Electricity"> Electricity</label>
+          <label><input type="checkbox" name="amenities" value="Internet"> Internet</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend class="section-title">Price & Status</legend>
+
+        <label class="form-label">Minimum Price (PKR):</label>
+        <input class="form-input" type="number" name="minPrice" placeholder="min price">
+
+        <label class="form-label">Maximum Price (PKR):</label>
+        <input class="form-input" type="number" name="maxPrice" placeholder="max price">
+
+        <label class="form-label">Currently living in the property?</label>
+        <select class="form-input" name="currentlyLiving">
+          <option value="Yes">Yes</option>
+          <option value="No">No</option>
+        </select>
+
+        <label class="form-label">Status:</label>
+        <select class="form-input" name="status">
+          <option value="For Rent">For Rent</option>
+        </select>
+
+        <label class="form-label">Car Port:</label>
+        <select class="form-input" name="carPort">
+          <option value="Yes">Yes</option>
+          <option value="No">No</option>
+        </select>
+      </fieldset>
+
+      <button class="submit-button" type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>

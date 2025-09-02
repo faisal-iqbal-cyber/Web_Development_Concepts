@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "6890360bca89ad24c9a4734c"
+  },
+  "propertyId": "6890348dca89ad24c9a47348",
+  "cardName": "Faisal Iqbal",
+  "cardNum": {
+    "$numberLong": "9479821374832472"
+  },
+  "expireMM": "02",
+  "expireYY": "25",
+  "cvc": 345,
+  "payment": 5000,
+  "purpose": "sale",
+  "method": "bank",
+  "featurePurpose": "sale",
+  "createdAt": {
+    "$date": "2025-08-04T04:24:43.001Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T04:24:43.001Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68904eb85455fcd399c079cb"
+  },
+  "propertyId": "68904d345455fcd399c079c7",
+  "cardName": "Faisal Iqbal",
+  "cardNum": {
+    "$numberLong": "928309489427364"
+  },
+  "expireMM": "10",
+  "expireYY": "26",
+  "cvc": 678,
+  "payment": 8000,
+  "purpose": "rent",
+  "method": "bank",
+  "featurePurpose": "rent",
+  "createdAt": {
+    "$date": "2025-08-04T06:10:00.426Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T06:10:00.426Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6890551d913c6ecfc464cf50"
+  },
+  "propertyId": "689053dc913c6ecfc464cf4c",
+  "cardName": "Ayaan",
+  "cardNum": {
+    "$numberLong": "5634564375675675"
+  },
+  "expireMM": "11",
+  "expireYY": "27",
+  "cvc": 987,
+  "payment": 7000,
+  "purpose": "sale",
+  "method": "bank",
+  "featurePurpose": "sale",
+  "createdAt": {
+    "$date": "2025-08-04T06:37:17.876Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T06:37:17.876Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68905903913c6ecfc464cf6c"
+  },
+  "propertyId": "68905765913c6ecfc464cf68",
+  "cardName": "Saeed",
+  "cardNum": {
+    "$numberLong": "284384762374234"
+  },
+  "expireMM": "05",
+  "expireYY": "27",
+  "cvc": 234,
+  "payment": 6000,
+  "purpose": "sale",
+  "method": "bank",
+  "featurePurpose": "sale",
+  "createdAt": {
+    "$date": "2025-08-04T06:53:55.619Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T06:53:55.619Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68905b23913c6ecfc464cf7a"
+  },
+  "propertyId": "689059da913c6ecfc464cf76",
+  "cardName": "Aiza",
+  "cardNum": {
+    "$numberLong": "8327434872342334"
+  },
+  "expireMM": "04",
+  "expireYY": "26",
+  "cvc": 546,
+  "payment": 6500,
+  "purpose": "sale",
+  "method": "bank",
+  "featurePurpose": "sale",
+  "createdAt": {
+    "$date": "2025-08-04T07:02:59.643Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T07:02:59.643Z"
+  },
+  "__v": 0
+}]

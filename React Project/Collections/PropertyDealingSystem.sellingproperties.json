@@ -1,0 +1,196 @@
+[{
+  "_id": {
+    "$oid": "6890348dca89ad24c9a47348"
+  },
+  "name": "Faisal Iqbal",
+  "id": "pvr6537343v",
+  "province": "Sindh",
+  "district": "Okara",
+  "city": "Gujranwala",
+  "streetNumber": "2",
+  "houseNumber": "5",
+  "postalCode": "53003",
+  "propertyType": "Residential",
+  "unitArea": "10 Marla",
+  "stories": "3",
+  "amenities": [
+    "Parking",
+    "Gym",
+    "Schools",
+    "Spa"
+  ],
+  "beds": "3",
+  "washrooms": "3",
+  "price": "2300852",
+  "currentlyLiving": "Yes",
+  "status": "For Sale",
+  "carPort": "No",
+  "exteriorImageUrls": [
+    "https://imagecdn.99acres.com//microsite/wp-content/blogs.dir/6161/files/2024/08/architectural-styles_modern-minimalism-pic-1_pinterest_Youtube.jpg"
+  ],
+  "interiorImageUrls": [
+    "https://images.unsplash.com/photo-1615529182904-14819c35db37?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8bGl2aW5nJTIwcm9vbSUyMGludGVyaW9yJTIwZGVzaWdufGVufDB8fDB8fHww",
+    "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW50ZXJpb3IlMjBkZXNpZ258ZW58MHx8MHx8fDA%3D",
+    "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?cs=srgb&dl=pexels-fotoaibe-1571460.jpg&fm=jpg",
+    "https://img.freepik.com/free-photo/3d-rendering-loft-luxury-living-room-with-bookshelf_105762-2104.jpg",
+    "https://images.pexels.com/photos/3797991/pexels-photo-3797991.jpeg?cs=srgb&dl=pexels-houzlook-3797991.jpg&fm=jpg",
+    "https://media.istockphoto.com/id/1938106570/photo/digitally-generated-domestic-bedroom-interior.jpg?s=612x612&w=0&k=20&c=bC_YWy11iWh0ZtHJIT5ia4v9QELdl94SVqDge9XNZcc=",
+    "https://media.designcafe.com/wp-content/uploads/2023/01/31151510/contemporary-interior-design-ideas-for-your-home.jpg",
+    "https://img.freepik.com/free-photo/picture-frame-by-velvet-armchair_53876-132788.jpg"
+  ],
+  "createdAt": {
+    "$date": "2025-08-04T04:18:21.335Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T04:23:42.161Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689053dc913c6ecfc464cf4c"
+  },
+  "name": "Ayaan Usman",
+  "id": "TRV173246RP",
+  "province": "Sindh",
+  "district": "Sahiwal",
+  "city": "Gujranwala",
+  "streetNumber": "4",
+  "houseNumber": "5",
+  "postalCode": "51002",
+  "propertyType": "Residential",
+  "unitArea": "10 Marla",
+  "stories": "2",
+  "amenities": [
+    "Parking",
+    "Playground",
+    "Parks"
+  ],
+  "beds": "8",
+  "washrooms": "12",
+  "price": "3500000",
+  "currentlyLiving": "Yes",
+  "status": "For Sale",
+  "carPort": "No",
+  "exteriorImageUrls": [
+    "https://media.istockphoto.com/id/2175972607/photo/modern-luxury-home-with-geometric-driveway-and-sunset-sky.jpg?s=612x612&w=0&k=20&c=0pvJ_frDStQGywjOptq9XmyEQgVIxfH3Yg7MbYIfIjI="
+  ],
+  "interiorImageUrls": [
+    "https://mlm-inc.com/wp-content/uploads/Small-Space-Interior-Design-Tips-and-Tricks.jpg",
+    "https://i.pinimg.com/736x/27/9f/45/279f45bff6602c6315bbc470234aba11.jpg",
+    "https://images.adsttc.com/media/images/632c/1ed8/5c11/c22d/15aa/f20e/newsletter/what-is-good-interior-design_7.jpg?1663835870",
+    "https://margaritabravo.com/wp-content/uploads/2022/10/luxury-2.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2023/1/AO/KM/VW/139282078/modern-bedroom-interior-designing.jpg",
+    "https://interiordesign.net/wp-content/uploads/2025/07/InteriorDesign_June2025_buzzispace.jpg",
+    "https://images.squarespace-cdn.com/content/v1/5485a6c4e4b0fb60932c1c20/1697546404892-R8S8ZHH5PVGCK6DUWITQ/image-asset.jpeg?format=2500w",
+    "https://devstudia54comadminstrapi.studia-54.group/uploads/Dressing_room_bathroom_3_logo_rodin_76316f4041.jpg",
+    "https://5.imimg.com/data5/SELLER/Default/2022/12/DI/WX/PB/46611623/home-interior-design.jpg",
+    "https://i.pinimg.com/736x/46/07/70/46077069a434d9ca283749b7b61493b6.jpg",
+    "https://www.decorpot.com/images/364877045What-is-room-interior-designs-and-its-benefits.jpg"
+  ],
+  "createdAt": {
+    "$date": "2025-08-04T06:31:56.097Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T06:36:48.384Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68905765913c6ecfc464cf68"
+  },
+  "name": "Saeed Yaseen",
+  "id": "FED173246OJ",
+  "province": "KPK",
+  "district": "Lahore",
+  "city": "Gujranwala",
+  "streetNumber": "8",
+  "houseNumber": "4",
+  "postalCode": "87655",
+  "propertyType": "Residential",
+  "unitArea": "10 Marla",
+  "stories": "3",
+  "amenities": [
+    "Gym",
+    "Swimming",
+    "Playground"
+  ],
+  "beds": "7",
+  "washrooms": "6",
+  "price": "5646800",
+  "currentlyLiving": "Yes",
+  "status": "For Sale",
+  "carPort": "Yes",
+  "exteriorImageUrls": [
+    "https://23226235.fs1.hubspotusercontent-na1.net/hub/23226235/hubfs/exterior-home-design/exterior-home-design-get-photorealistic.png?width=2688&height=1510&name=exterior-home-design-get-photorealistic.png"
+  ],
+  "interiorImageUrls": [
+    "https://images.livspace-cdn.com/w:3840/plain/https://d3gq2merok8n5r.cloudfront.net/abhinav/ond-1634120396-Obfdc/1-2025-1736068988-NDPD1/amj-1743406946-9EQzZ/mbr-1743665419-bff6C/mbr-21-1750853745-t6qdp.jpg",
+    "https://www.decorilla.com/online-decorating/wp-content/uploads/2020/06/modern-interior-design-living-room-by-decorilla-designer-mladen-c.jpeg",
+    "https://vrist.in/blog/wp-content/uploads/2018/08/li.jpg",
+    "https://cdn.prod.website-files.com/6334a8d89862a1cc15eae9e1/655bf2d29df6379e775bf677_9d45ce07.jpeg",
+    "https://media.istockphoto.com/id/1494221275/photo/open-plan-living-room-with-white-kitchen.jpg?s=612x612&w=0&k=20&c=f1heP9XHmQKj2c7Z5eW3kdwGNkjh7O1VQzrCUukcUqg=",
+    "https://plus.unsplash.com/premium_photo-1681113076872-c74b8926e70c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGludGVyaW9yJTIwZGVzaWdufGVufDB8fDB8fHww",
+    "https://destinationcompress.s3.ap-south-1.amazonaws.com/783cb815-42c6-4c70-b275-a104ef6b2111.jpg",
+    "https://d1zytm2vixs7y5.cloudfront.net/app/uploads/2024/01/18104116/GettyImages-1270113359-1310x737.jpg",
+    "https://assets.vogue.com/photos/68816f487be6742d46c0fcd3/4:3/w_1600%2Cc_limit/Avondale%25203578%2520-%2520VERANDA%2520(1).jpg",
+    "https://gharplans.pk/wp-content/uploads/2024/01/15-jan-2024-3-592x444.webp"
+  ],
+  "createdAt": {
+    "$date": "2025-08-04T06:47:01.062Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T06:52:42.823Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689059da913c6ecfc464cf76"
+  },
+  "name": "Aiza Ali",
+  "id": "GRU173246OV",
+  "province": "KPK",
+  "district": "Lahore",
+  "city": "Gujranwala",
+  "streetNumber": "12",
+  "houseNumber": "15",
+  "postalCode": "54332",
+  "propertyType": "Residential",
+  "unitArea": "10 Marla",
+  "stories": "2",
+  "amenities": [
+    "Playground",
+    "Schools",
+    "Hospitals"
+  ],
+  "beds": "5",
+  "washrooms": "4",
+  "price": "7564423",
+  "currentlyLiving": "Yes",
+  "status": "For Sale",
+  "carPort": "Yes",
+  "exteriorImageUrls": [
+    "https://cdn.brookfieldresidential.net/-/media/brp/global/modules/news-and-blog/corporate/exterior-paint-modern-home/exterior-of-mosaic-6-in-mosaic-portfolio-at-brighton-crossing-in-brighton-co.jpg?rev=f0e0fb6cb15d43d7beaaccc5e004575e"
+  ],
+  "interiorImageUrls": [
+    "https://images.unsplash.com/photo-1613545325278-f24b0cae1224?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aG9tZSUyMGludGVyaW9yfGVufDB8fDB8fHww",
+    "https://img.freepik.com/free-psd/blank-wall-psd-japandi-living-room-interior_53876-109284.jpg?semt=ais_hybrid&w=740&q=80",
+    "https://media.architecturaldigest.com/photos/63ed00a09e7f1c8e89fb32d0/1:1/w_5504,h_5504,c_limit/Shot-06_177_RT_V2.jpeg",
+    "https://www.nca.edu.pk/images/interior-design-m.jpg?time=1753315200051",
+    "https://cdn.pixabay.com/photo/2015/04/20/06/46/office-730681_640.jpg",
+    "https://hips.hearstapps.com/hmg-prod/images/hbx070124winsomeinterior-005-66f6f254dcb38.jpg?crop=1xw:1xh;center,top&resize=980:*",
+    "https://www.trustile.com/sites/default/files/2025-01/arch-style-int_craftsman.png",
+    "https://gharplans.pk/wp-content/uploads/2024/01/15-jan-2024-3-592x444.webp",
+    "https://foyr.com/learn/wp-content/uploads/2021/10/interior-design-rule-1-1024x576.png",
+    "https://img.freepik.com/free-vector/empty-storehouse-warehouse-interior-factory_1441-3877.jpg?semt=ais_hybrid&w=740"
+  ],
+  "createdAt": {
+    "$date": "2025-08-04T06:57:30.644Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T07:02:20.836Z"
+  },
+  "__v": 0
+}]

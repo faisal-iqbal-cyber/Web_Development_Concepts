@@ -1,0 +1,31 @@
+.div1{
+    background-color: #0d385e;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    width : 440px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.form-label{
+   display : block;
+   font-weight:bold;
+   color : rgb(251, 251, 251);
+   margin-left: -260px;
+   padding: 15px;
+   font-size: 20px;
+}
+.form-select{
+    width : 95%;
+    padding: 10px 15px;
+    border : 1px solid black;
+    border-radius: 4px;
+    font-size: 16px;
+    color : #0f579f;
+    background-color: #fdf9f9;
+    cursor : pointer;
+}
+.form-select:focus{
+    outline : none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52 , 152 , 219 , 0.2);
+}

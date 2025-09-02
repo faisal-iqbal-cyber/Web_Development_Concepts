@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selling Property</title>
+    <link rel="stylesheet" href="/sellProperty.css">
+</head>
+<body class="body">
+    <h1 class="title">Selling Property Details</h1>
+    <div class="main">
+        <form class="container" action="/property/sellingProperty" method="POST">
+            <h2 class="section-heading">Owner Information</h2>
+            <label class="label" for="name">Name:</label>
+            <input class="input" type="text" id="name" name="name" required><br>
+
+            <label class="label" for="id">Registration ID:</label>
+            <input class="input" type="text" id="id" name="id" required><br>
+
+            <h2 class="section-heading">Property Location</h2>
+            <label class="label" for="province">Province:</label>
+            <select class="select" name="province" id="province">
+                <option value="Punjab">Punjab</option>
+                <option value="Sindh">Sindh</option>
+                <option value="KPK">KPK</option>
+                <option value="Balochistan">Balochistan</option>
+            </select><br>
+
+            <label class="label" for="district">District:</label>
+            <input class="input" type="text" id="district" name="district" required><br>
+
+            <label class="label" for="city">City:</label>
+            <select class="select" name="city" id="city">
+                <option value="Lahore">Lahore</option>
+                <option value="Karachi">Karachi</option>
+                <option value="Gujranwala">Gujranwala</option>
+                <option value="Faisalabad">Faisalabad</option>
+            </select><br>
+
+            <label class="label" for="streetNumber">Street Number:</label>
+            <input class="input" type="text" id="streetNumber" name="streetNumber" required><br>
+
+            <label class="label" for="houseNumber">House/Plot Number:</label>
+            <input class="input" type="text" id="houseNumber" name="houseNumber" required><br>
+
+            <label class="label" for="postalCode">Postal Code:</label>
+            <input class="input" type="text" id="postalCode" name="postalCode" required><br>
+
+            <h2 class="section-heading">Property Details</h2>
+            <label class="label">Property Type:</label><br>
+            <div class="radio-group">
+            <input type="radio" id="residential" name="propertyType" value="Residential">
+            <label for="residential">Residential</label>
+            <input type="radio" id="commercial" name="propertyType" value="Commercial">
+            <label for="commercial">Commercial</label>
+            </div><br>
+
+            <label class="label" for="unitArea">Unit Area:</label>
+            <select class="select" name="unitArea" id="unitArea">
+                <option value="">Select Area</option>
+                <option value="5 Marla">5 Marla</option>
+                <option value="10 Marla">10 Marla</option>
+                <option value="1 Kanal">1 Kanal</option>
+                <option value="2 Kanal">2 Kanal</option>
+            </select><br>
+
+            <label class="label" for="stories">Stories:</label>
+            <input class="input" type="text" id="stories" name="stories" required><br>
+
+            <label class="label" for="beds">Bedrooms:</label>
+            <input class="input" type="text" id="beds" name="beds" required><br>
+
+            <label class="label" for="washrooms">Washrooms:</label>
+            <input class="input" type="text" id="washrooms" name="washrooms" required><br>
+
+            <label class="label">Amenities:</label><br>
+            <div class="checkbox-group">
+            <input type="checkbox" id="parking" name="amenities" value="Parking">
+            <label for="parking">Parking</label>
+            <input type="checkbox" id="parks" name="amenities" value="Parks">
+            <label for="parks">Parks</label>
+            <input type="checkbox" id="schools" name="amenities" value="Schools">
+            <label for="schools">Schools</label>
+            <input type="checkbox" id="hospitals" name="amenities" value="Hospitals">
+            <label for="hospitals">Hospitals</label>
+            </div><br>
+
+            <h2 class="section-heading">Price & Status</h2>
+            <label class="label" for="price">Property Price (PKR):</label>
+            <input class="input" type="text" id="price" name="price" required><br>
+
+            <label class="label" for="currentlyLiving">Currently Living?</label>
+            <select class="select" name="currentlyLiving" id="currentlyLiving">
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select><br>
+
+            <label class="label" for="status">Status:</label>
+            <select class="select" name="status" id="status">
+                <option value="For Sale">For Sale</option>
+            </select><br>
+
+            <label class="label" for="carPort">Car Port:</label>
+            <select class="select" name="carPort" id="carPort">
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select><br>
+
+            <input class="submit" type="submit" value="Submit Property">
+        </form>
+    </div>
+</body>
+</html>

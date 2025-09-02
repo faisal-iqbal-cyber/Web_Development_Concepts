@@ -1,0 +1,51 @@
+[{
+  "_id": {
+    "$oid": "68904d345455fcd399c079c7"
+  },
+  "name": "Noman Ali",
+  "id": "pvr6hf5343v",
+  "province": "Balochistan",
+  "district": "Hujra",
+  "city": "Karachi",
+  "streetNumber": "3",
+  "houseNumber": "4",
+  "postalCode": "53003",
+  "propertyType": "Industrial",
+  "unitArea": "1 Kanal",
+  "stories": "4",
+  "amenities": [
+    "Parking",
+    "Swimming",
+    "Parks",
+    "Gym"
+  ],
+  "beds": "5",
+  "washrooms": "5",
+  "minPrice": "20000",
+  "maxPrice": "30000",
+  "currentlyLiving": "Yes",
+  "status": "For Rent",
+  "carPort": "Yes",
+  "exteriorImageUrls": [
+    "https://st.hzcdn.com/simgs/924148870473400c_14-4642/home-design.jpg"
+  ],
+  "interiorImageUrls": [
+    "https://aenzay.com//wp-content/uploads/2023/06/Boys-Bed-01-scaled.jpg",
+    "https://jumanji.livspace-cdn.com/magazine/wp-content/uploads/sites/2/2021/06/10131120/interior-wall-design.jpg",
+    "https://www.decorpot.com/images/blogimage1361284108interior-designs-for-master-bedroom.jpg",
+    "https://cdn.home-designing.com/wp-content/uploads/2022/03/modern-sofa.jpg",
+    "https://cdn.home-designing.com/wp-content/uploads/2019/04/concrete-decor-living-room.jpg",
+    "https://modeneseinteriors.com/uploads/2022/04/color-scheme-luxury-residence-1024x1024.jpg",
+    "https://t3.ftcdn.net/jpg/03/25/31/34/360_F_325313461_0KREdIW6hXqc0eMxfupDnTaJtj2ln6Vd.jpg",
+    "https://landmarksarchitects.com/wp-content/uploads/2024/04/Modern-Luxury-Living-Room-08.04.2024.jpg",
+    "https://saaraspaces.com/wp-content/uploads/2024/07/imgpsh_fullsize_anim-scaled.jpg",
+    "https://i.pinimg.com/736x/bc/6a/bf/bc6abf7bc4a0194db9fcad9013240baa.jpg"
+  ],
+  "createdAt": {
+    "$date": "2025-08-04T06:03:32.770Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-04T06:09:28.419Z"
+  },
+  "__v": 0
+}]

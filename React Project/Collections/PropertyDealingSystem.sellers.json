@@ -1,0 +1,100 @@
+[{
+  "_id": {
+    "$oid": "68903409ca89ad24c9a47346"
+  },
+  "firstName": "Faisal",
+  "lastName": "Iqbal",
+  "email": "221370186@gift.edu.pk",
+  "cnic": "35301-8927326-3",
+  "province": "Punjab",
+  "purpose": "Sell",
+  "phoneNumber": "0315-6215365",
+  "city": "Gujranwala",
+  "streetNo": "2",
+  "houseNo": "5",
+  "postalCode": "5300",
+  "userId": {
+    "$oid": "689033dfca89ad24c9a47343"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68904cef5455fcd399c079c5"
+  },
+  "firstName": "Noman",
+  "lastName": "Ali",
+  "email": "noman@gmail.com",
+  "cnic": "35301-8927326-3",
+  "province": "KhyberPakhtunhwa",
+  "purpose": "Rent",
+  "phoneNumber": "0303-2167357",
+  "city": "Lahore",
+  "streetNo": "2",
+  "houseNo": "5",
+  "postalCode": "5300",
+  "userId": {
+    "$oid": "68904cba5455fcd399c079c2"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6890534a913c6ecfc464cf4a"
+  },
+  "firstName": "Ayaan",
+  "lastName": "Usman",
+  "email": "ayaan@gmail.com",
+  "cnic": "35301-3434534-3",
+  "province": "Balochistan",
+  "purpose": "Sell",
+  "phoneNumber": "0315-6215365",
+  "city": "Gujranwala",
+  "streetNo": "3",
+  "houseNo": "4",
+  "postalCode": "5200",
+  "userId": {
+    "$oid": "68905322913c6ecfc464cf47"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6890570f913c6ecfc464cf66"
+  },
+  "firstName": "Saeed",
+  "lastName": "Yaseen",
+  "email": "saeed@gmail.com",
+  "cnic": "35301-8734834-7",
+  "province": "Punjab",
+  "purpose": "Sell",
+  "phoneNumber": "0334-5878746",
+  "city": "Gujranwala",
+  "streetNo": "8",
+  "houseNo": "4",
+  "postalCode": "8765",
+  "userId": {
+    "$oid": "689056cf913c6ecfc464cf63"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6890599b913c6ecfc464cf74"
+  },
+  "firstName": "Aiza",
+  "lastName": "Ali",
+  "email": "aiza@gmail.com",
+  "cnic": "35338-4983748-2",
+  "province": "KhyberPakhtunhwa",
+  "purpose": "Sell",
+  "phoneNumber": "0343-4723647",
+  "city": "Gujranwala",
+  "streetNo": "12",
+  "houseNo": "15",
+  "postalCode": "54332",
+  "userId": {
+    "$oid": "68905968913c6ecfc464cf71"
+  },
+  "__v": 0
+}]

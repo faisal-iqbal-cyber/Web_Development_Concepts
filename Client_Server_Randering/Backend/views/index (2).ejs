@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Submitted Property Details</title>
+</head>
+<body>
+  <h1>Submitted Property by <%= user.name %></h1>
+  <h2>Registration ID: <%= user.id %></h2>
+  <h2>Province: <%= user.province %></h2>
+  <h2>District: <%= user.district %></h2>
+  <h2>City: <%= user.city %></h2>
+  <h2>Street Number: <%= user.streetNumber %></h2>
+  <h2>House Number: <%= user.houseNumber %></h2>
+  <h2>Postal Code: <%= user.postalCode %></h2>
+  <h2>Property Type: <%= user.propertyType %></h2>
+  <h2>Unit Area: <%= user.unitArea %></h2>
+  <h2>Stories: <%= user.stories %></h2>
+  <h2>Bedrooms: <%= user.beds %></h2>
+  <h2>Washrooms: <%= user.washrooms %></h2>
+  <h2>Price: PKR <%= user.price %></h2>
+  <h2>Status: <%= user.status %></h2>
+  <h2>Car Port: <%= user.carPort %></h2>
+
+  <h3>Amenities:</h3>
+  <ul>
+    <% if (Array.isArray(user.amenities)) { %>
+      <% user.amenities.forEach(item => { %>
+        <li><%= item %></li>
+      <% }) %>
+    <% } else { %>
+      <li><%= user.amenities %></li>
+    <% } %>
+  </ul>
+</body>
+</html>

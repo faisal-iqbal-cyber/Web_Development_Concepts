@@ -1,0 +1,70 @@
+[{
+  "_id": {
+    "$oid": "689033dfca89ad24c9a47343"
+  },
+  "fname": "Faisal",
+  "lname": "Iqbal",
+  "email": "221370186@gift.edu.pk",
+  "password": "$2b$08$WRvW3jDla3gnBZY6OX6.hOUVtwqjQHXsxLGRzHJp2fJpyAEkpyyji",
+  "role": "seller",
+  "createdAt": {
+    "$date": "2025-08-04T04:15:27.104Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68904cba5455fcd399c079c2"
+  },
+  "fname": "Noman",
+  "lname": "Ali",
+  "email": "noman@gmail.com",
+  "password": "$2b$08$tx7luQtxywt/UGF8U/qguOI6SvsUl/aoGaYYqgNYH/k44Y3b9mu86",
+  "role": "seller",
+  "createdAt": {
+    "$date": "2025-08-04T06:01:30.664Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68905322913c6ecfc464cf47"
+  },
+  "fname": "Ayaan",
+  "lname": "Usman",
+  "email": "ayaan@gmail.com",
+  "password": "$2b$08$DzjVrRIoIcARvmW6uevOMe/K80xKQL.Gx/2TbkuqlAPvUiYqlnine",
+  "role": "seller",
+  "createdAt": {
+    "$date": "2025-08-04T06:28:50.985Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "689056cf913c6ecfc464cf63"
+  },
+  "fname": "Saeed",
+  "lname": "Yaseen",
+  "email": "saeed@gmail.com",
+  "password": "$2b$08$NUqb63D3T4tEC51OOHvWbexZ1ZNTSTdC/NoSECjFcdRkE34tMT/vS",
+  "role": "seller",
+  "createdAt": {
+    "$date": "2025-08-04T06:44:31.965Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68905968913c6ecfc464cf71"
+  },
+  "fname": "Aiza",
+  "lname": "Ali",
+  "email": "aiza@gmail.com",
+  "password": "$2b$08$X.xoIbUOZoa0RUszt1KN1exXY7BY98k9/lE1bPIkgu6iwyQaNERKC",
+  "role": "seller",
+  "createdAt": {
+    "$date": "2025-08-04T06:55:36.685Z"
+  },
+  "__v": 0
+}]
